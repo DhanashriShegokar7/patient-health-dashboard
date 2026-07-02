@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Patient Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR - वरती -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="">
+    </div>
+    <div class="nav-links">
+      <a href="#" class="active">Overview</a>
+      <a href="#">Patients</a>
+      <a href="#">Schedule</a>
+      <a href="#">Message</a>
+      <a href="#">Transactions</a>
+    </div>
+    <div class="doctor-info">
+      <img src="images/doctor.png" alt="Doctor" />
+      <div>
+        <p class="doctor-name">Dr. Jose Simmons</p>
+        <p class="doctor-role">General Practitioner</p>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN LAYOUT -->
+  <div class="layout">
+
+    <!-- LEFT: Patient List -->
+    <aside class="sidebar">
+      <h2>Patients</h2>
+      <input type="text" placeholder="Search patients..." />
+      <div id="patientList"></div>
+    </aside>
+
+    <!-- CENTER -->
+    <main class="center">
+
+      <!-- Blood Pressure Chart -->
+      <div class="card">
+        <h2>Diagnosis History</h2>
+        <div class="chart-wrap">
+          <canvas id="bpChart"></canvas>
+        </div>
+        <div class="bp-legend" id="bpLegend"></div>
+      </div>
+
+      <!-- Diagnostic Table -->
+      <div class="card">
+        <h2>Diagnostic List</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Problem/Diagnosis</th>
+              <th>Description</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="diagBody"></tbody>
+        </table>
+      </div>
+
+    </main>
+
+    <!-- RIGHT -->
+    <aside class="right">
+      <div class="card" id="profileCard"></div>
+      <div class="card">
+        <h2>Lab Results</h2>
+        <ul id="labList" ></ul>
+      </div>
+    </aside>
+
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
